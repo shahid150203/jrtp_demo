@@ -3,4 +3,6 @@ public class Shahid{
     int b=20;
     int c=i+j;
     System.out.println(c);
+    System.out.println(a);
+    System.out.println(b);
 }
