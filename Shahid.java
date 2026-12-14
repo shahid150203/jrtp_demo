@@ -1,4 +1,6 @@
 public class Shahid{
-    int i=10;
-    int j=20;
+    int a=10;
+    int b=20;
+    int c=i+j;
+    System.out.println(c);
 }
