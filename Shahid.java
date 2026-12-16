@@ -5,4 +5,5 @@ public class Shahid{
     System.out.println(c);
     System.out.println(a);
     System.out.println(b);
+    logger.info("shahid sheikh");
 }
