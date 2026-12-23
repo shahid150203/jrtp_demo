@@ -4,4 +4,5 @@ public class Jrtp{
   System.out.println(i+j);
   System.out.println(i);
   String s1="Shahid";
+  System.out.println(j);
 }
