@@ -3,4 +3,5 @@ public class Jrtp{
   int j=20;
   System.out.println(i+j);
   System.out.println(i);
+  System.out.println(j);
 }
