@@ -6,7 +6,12 @@ public class Linux{
         int b = 202;
         System.out.println(a+b);
         System.out.println(a/b);
+
+        String word =Linux.name();
+        System.out.println(word);
     }
     
-    
+    public static String name(){
+        return "This is a Linux class";
+    }
 }
