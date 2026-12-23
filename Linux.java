@@ -10,10 +10,6 @@ public class Linux{
         String word =Linux.name();
         System.out.println(word);
     }
-
-    public void demo(){
-        logger.info("Shahid Sheikh");
-    }
     
     public static String name(){
         return "This is a Linux class";
